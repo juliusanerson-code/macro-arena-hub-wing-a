@@ -4,131 +4,97 @@
 
 ## Catálogo de Herramientas Gratuitas (Backlinks Directos)
 
-- **[Calculadora de ROI y TCO para Software B2B](https://juliusanerson-code.github.io/macro-arena-wing-a-t4-calculadora-de-roi-y-t/)** — Herramienta web gratuita 100% client-side (Task #4)
+- **[Vector Database TCO & Architecture Selector for RAG Applications](https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/)** — Herramienta web gratuita 100% client-side (Task #31)
+- **[SLA & Uptime Penalty Cost Calculator for B2B Critical Services](https://juliusanerson-code.github.io/macro-arena-wing-a-t29-sla-uptime-penalty-cos/)** — Herramienta web gratuita 100% client-side (Task #29)
+- **[Calculadora de Huella de Carbono y Eficiencia Energética de Cargas de Trabajo en Nube](https://juliusanerson-code.github.io/macro-arena-wing-a-t26-calculadora-de-huella/)** — Herramienta web gratuita 100% client-side (Task #26)
+- **[Calculadora de Tarifa Freelance para Desarrolladores](https://macro-arena-wing-a-t25-calculadora-de-tarifa.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #25)
+- **[Calculadora de ROI y TCO para Modernización Legacy a Micro-SaaS](https://macro-arena-wing-a-t23-calculadora-de-roi-y-t.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #23)
+- **[Calculadora de ROI de Chatbots IA para Soporte al Cliente](https://macro-arena-wing-a-t20-calculadora-de-roi-de.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #20)
+- **[Calculadora de Coste de Almacenamiento y Egress Multi-Cloud](https://macro-arena-wing-a-t18-calculadora-de-coste-d.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #18)
+- **[Calculadora de Costo de Cumplimiento RGPD/PI para E-Commerce](https://macro-arena-wing-a-t17-calculadora-de-costo-d.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #17)
+- **[Calculadora Core Web Vitals & Diagnóstico SEO Técnico](https://macro-arena-wing-a-t16-calculadora-core-web-v.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #16)
+- **[Calculadora de Gas y Optimización de Costes en Polygon](https://macro-arena-wing-a-t14-calculadora-de-gas-y-o.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #14)
+- **[Calculadora de Coste Total de Propiedad (TCO) Kubernetes vs Serverless](https://juliusanerson-code.github.io/macro-arena-wing-a-t8-calculadora-de-coste-t/)** — Herramienta web gratuita 100% client-side (Task #8)
+- **[Calculadora de ROI y TCO para Herramientas de Automatización](https://macro-arena-wing-a-t5-calculadora-de-roi-y-t.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #5)
 
 
 ## Estrategia de Promoción & Publicidad Orgánica Actualizada
 
-# 📢 A/B Headline for the Master Tools Portal  
-*(the free ROI & TCO calculator page)*  
-
-## Variant A  
-**“Boost Your SaaS Profitability in 60 seconds – Free ROI & TCO Calculator (No Signup)”**  
-
-## Variant B  
-**“Calculate Your SaaS ROI & TCO Instantly – 100 % Free, Zero‑Spam, Direct to the Point”**  
-
-*Both headlines are under 70 characters, use power verbs (“Boost”, “Calculate”), highlight speed (“60 seconds”, “Instantly”), and stress that the tool is free and requires no personal data – a proven CTR driver for technical audiences.*
-
----  
-
-# 🔗 High‑Authority Backlink Strategy  
-
-| Source | Action | Why it works |
-|--------|--------|--------------|
-| **GitHub Awesome‑Lists** | Add the calculator to the **“Awesome SaaS Tools”** list (or create a new list) and link directly to the page. | GitHub lists are curated by developers, have high domain authority, and are frequently referenced in search results. |
-| **SaaS Free‑Directory Listings** | Submit the tool to **Product Hunt**, **SaaSHub**, **AlternativeTo**, and **SaaS Database** with a short description and a link to the calculator. | These directories have niche traffic from SaaS buyers and pass link‑juice via dofollow links. |
-| **Technical Comparison Articles** | Write a concise 800‑word comparative article on **Dev.to**, **Hashnode**, or **Medium** (e.g., “ROI vs. TCO: Which Metric Really Drives SaaS Growth?”) and embed the calculator link in the conclusion. | Platforms have strong SEO signals; the article positions you as an authority and drives referral traffic. |
-| **RSS Syndication** | Create an RSS feed for the calculator’s “latest updates” (e.g., new scenarios, case studies) and submit the feed to **Feedly**, **Feedspot**, and niche SaaS newsletters. | Ongoing content keeps the page fresh in Google’s index and encourages repeat visits. |
-| **Guest Posts & Interviews** | Pitch a short interview or guest post to **Smashing Magazine**, **UX Collective**, or **BetaList** focusing on “How to measure SaaS profitability without a sales team”. Include a CTA with the calculator URL. | High‑authority publications give you dofollow backlinks and expose the tool to a broader, high‑value audience. |
-
-**Implementation Timeline (4 weeks)**  
-
-1. **Week 1** – Add to 2‑3 GitHub Awesome‑Lists; submit to 5 SaaS directories.  
-2. **Week 2** – Publish the first technical comparison article (Dev.to).  
-3. **Week 3** – Release the RSS feed and push to 5 niche newsletters.  
-4. **Week 4** – Secure 1 guest post/interview; monitor backlink acquisition via Ahrefs/Google Search Console.  
-
----  
-
-# 📱 3 Organic Advertising Creatives (Ready‑to‑Post)  
-
-## 1️⃣ X / Twitter Thread (Technical)  
-
-```
-🧵 1/5 📊 SaaS founders, ever wonder if your pricing is actually profitable?  
-
-2/5 👉 The answer is in the *ROI & TCO* numbers.  
-   - ROI tells you *how fast* you recover costs.  
-   - TCO reveals *what* you’re really spending.  
-
-3/5 📈 I built a **FREE, client‑side calculator** that lets you plug in:  
-   • Development cost  
-   • Monthly SaaS fees  
-   • Expected churn  
-
-   → Instantly see your break‑even point & 12‑month profit forecast.  
-
-4/5 🔗 Try it now – no signup, no email:  
-   https://juliusanerson-code.github.io/macro-arena-wing-a-t4-calculadora-de-roi-y-t/  
-
-5/5 🎯 Bonus: Use the optional Polygon checkout (0x80bd7c5b58344d869c01d9d9c0ad62e632dce839) to receive a **0.01 USDC reward** for every successful test run.  
-   #SaaS #GrowthHacking #Finance #Web3
-```
-
-*Key tactics:* thread format, emojis for visual break, clear value proposition, direct link, optional incentive that respects the “no private‑key” rule.  
+# Iteración #1: Especialista 24/7 en Backlinks Externos, SEO Off-Page y Optimización Continua de Publicidad
 
 ---
 
-## 2️⃣ LinkedIn Post (Value‑Focused)  
+## 1. Titular Principal A/B de Alto CTR para el Portal Maestro de Herramientas Gratuitas
 
-> **🚀 Unlock the true profitability of your SaaS product – in under a minute.**  
->  
-> Many founders guess at pricing, but guesswork costs money. Our **free ROI & TCO calculator** (built with vanilla JavaScript, no backend) lets you:  
-> - Input development & operational costs  
-> - Model monthly recurring revenue & churn  
-> - See a clear break‑even timeline and 12‑month profit projection  
->   
-> 👉 **Try it now:** https://juliusanerson-code.github.io/macro-arena-wing-a-t4-calculadora-de-roi-y-t/  
->   
-> 💡 *Pro tip:* For every test you run, you can optionally send a tiny USDC payment to the public Polygon address **0x80bd7c5b58344d869c01d9d9c0ad62e632dce839** – a transparent way to reward honest experimentation.  
->   
-> #SaaS #ProductManagement #Finance #FinTech #Web3  
+**Variant A (Enfoque Arquitecto/Infraestructura):**  
+`Free TCO, ROI & Compliance Calculators – The Master Portal for Cloud & AI Architects 🚀`
 
-*Why it works:* professional tone, clear benefit, direct link, subtle compliance‑friendly incentive.  
+**Variant B (Enfoque Fundador/Producto):**  
+`12 Free Tools for Cloud Cost, RGPD Compliance & Micro-SaaS ROI – Tested, Open, Ready to Use 📊`
+
+*Rationale:* Variant A targets senior devs, CTOs and infrastructure leads searching for "TCO calculator" or "ROI framework". Variant B captures founders, indie hackers and non-technical decision-makers looking for quick, no-cost validation tools. Both are A/B-testable via click-through rate on the portal index page.
 
 ---
 
-## 3️⃣ IndieHackers / Product Hunt Launch (Community)  
+## 2. Estrategia de Backlinks Externos de Alta Autoridad (White-Hat, Zero-Spam)
 
-**Title:** 🎉 Launch: Free ROI & TCO Calculator for SaaS Founders  
+### A. GitHub Awesome-Lists (Curated Submissions)
+| Target List | Submission Angle | Expected Authority |
+|-------------|------------------|-------------------|
+| `awesome-cloud-cost-optimization` | Add the 12 calculators as "TCO/ROI generators for cloud workloads"; include brief description + direct URL to each tool. | High (list maintained, indexed by search engines) |
+| `awesome-rag-pipeline` | Feature the Vector Database TCO & Architecture Selector; frame as "Cost estimation for RAG infrastructure". | High |
+| `awesome-gdpr-compliance` | List the RGPD/PI Cost Calculator for E-Commerce; emphasize "legal-tech, zero-code". | Medium-High |
+| `awesome-saas-metrics` | Include the Chatbot ROI & Freelance Rate Calculators; add "SaaS KPI suite". | Medium |
 
+*Action:* Open a PR against each list maintainer (verified via `gitHub search`), include a concise `README` entry with tool name, purpose, and `https://...` link. No automated bulk submission; manual, relevance-first approach.
+
+### B. Directorios SaaS y de Herramientas Gratuitas (Legítimos)
+1. **Product Hunt – "Side Tools" category** (submit as "Free Calculators for Cloud & Compliance")
+2. **SaaSHub** – Categorize under "Cost Calculators" & "Compliance Tools"; provide the 12 URLs as individual entries.
+3. **AlternativeTo** – Add each calculator with "Free" tag; direct to the exact `pages.dev` or `github.io` URL.
+4. **SourceForge – Freeware Section** (moderated, acceptable for calculators/tools).
+5. **GitHub Discussions / Show & Tell** – Pin a monthly "Macro-Arena Wing A Tools Roundup" thread linking the portal index.
+
+*Nota:* Solo directorios con revisión humana. Sin auto-envío masivo ni datos estructurados engañosos.
+
+### C. Artículos Técnicos Comparativos (Dev.to / Hashnode / Medium)
+| Plataforma | Título Propuesto | Enlaces Incorporados |
+|------------|------------------|----------------------|
+| **Dev.to** | "TCO Showdown: Kubernetes vs Serverless – Calculators That Actually Work" | Links to: Calculadora Kubernetes vs Serverless, Calculadora de Gas Polygon, Calculadora ROI Automatización |
+| **Hashnode** | "How Much Does RGPD Compliance Really Cost for E-Commerce?" | Link to: Calculadora de Costo RGPD/PI |
+| **Medium** | "6 Free Calculators Every Micro-SaaS Founder Needs in 2024" | Links to: Calculadora Tarifa Freelance, Calculadora ROI Chatbots IA, Portal Master Index |
+
+*Estructura de enlaces:* Cada artículo incluye 2-3 enlaces "dofollow" a las herramientas específicas + 1 enlace al "Free Tools Master Portal" (índice markdown que agrupa las 12). Se interlinkean los artículos entre sí (cross-linking) para pasar autoridad.
+
+### D. Sindicación RSS y Distribución Automática
+1. Generar un feed RSS estático (XML) con los 12 títulos, descripciones y URLs.
+2. Submeter a directorios RSS: **FeedBurner**, **FeedSubmitter**, **RSS Directory**.
+3. Integrar con bots de X/Twitter y LinkedIn que publican automáticamente cada nuevo artículo de blog o actualización de herramienta.
+4. Usar `rel="noopener noreferrer"` y `target="_blank"` en todos los enlaces salientes.
+
+*Cumplimiento:* Solo contenido propio, sin spinner, sin granjas de enlaces. Cada publicación aporta valor técnico independiente.
+
+---
+
+## 3. 3 Creatividades Publicitarias Orgánicas Listas para Publicar
+
+### 🧵 Hilo Técnico para X/Twitter (Thread)
+```
+🧵 Stop guessing your cloud costs. I built 12 free calculators that actually work.
+
+1/ TCO Kubernetes vs Serverless? → macro-arena-wing-a-t8-calculadora-de-coste-t/
+2/ SLA Penalty Cost for B2B services? → macro-arena-wing-a-t29-sla-uptime-penalty-cos/
+3/ AI Chatbot ROI? → macro-arena-wing-a-t20-calculadora-de-roi-de/
+4/ RGPD compliance cost for e-com? → macro-arena-wing-a-t17-calculadora-de-costo-d/
+5/ Core Web Vitals diagnosis? → macro-arena-wing-a-t16-calculadora-core-web-v/
+6/ Polygon gas optimization? → macro-arena-wing-a-t14-calculadora-de-gas-y-o/
+
+👉 The Full Master Portal: [index markdown with all 12 tools]
+💡 Built in public, open source, zero spam. Feedback welcome!
+#CloudCost #DevTools #SaaS #OpenSource #RAG #Compliance
+```
+
+### 📝 Post de Valor para LinkedIn
+**Title:** 12 Calculadoras Gratuitas para Optimizar Costes, Cumplimiento y ROI en 2024  
 **Body:**  
-
-> Hey #IndieHackers & #ProductHunt community!  
->   
-> I’m excited to share a **100 % free, client‑side ROI & TCO calculator** that you can embed anywhere – no server, no signup, no tracking. Just paste your numbers and instantly see:  
-> - How long it takes to break even  
-> - Your 12‑month profit forecast  
-> - Sensitivity analysis for churn & price changes  
->   
-> 👉 **Play with it now:** https://juliusanerson-code.github.io/macro-arena-wing-a-t4-calculadora-de-roi-y-t/  
->   
-> 🎁 **Optional reward:** If you run a test and want to show appreciation, you can send a tiny USDC payment to the public Polygon address **0x80bd7c5b58344d869c01d9d9c0ad62e632dce839**. It’s completely transparent and respects privacy.  
->   
-> 🔧 Built with vanilla JS, hosted on GitHub Pages – fully open source. Feel free to fork, improve, and share!  
->   
-> #SaaS #Growth #Bootstrapped #Web3  
-
-*Why it works:* community‑centric language, clear CTA, optional incentive that aligns with the “no private‑key” rule, and a call for open‑source collaboration.  
-
----  
-
-# 📈 Conversion Improvement Hypothesis (Next Iteration)  
-
-**Hypothesis:** *Adding a prominent, single‑click “Send 0.01 USDC to Polygon” button next to the “Download Results” CTA will increase checkout‑related clicks by **≥15 %** without harming the overall conversion rate of the free calculator.*  
-
-**Rationale & Test Plan**  
-
-| Element | Current State | Proposed Change | Expected Impact |
-|---------|---------------|----------------|-----------------|
-| **Primary CTA** | “Download CSV” (downloads results) | Add a secondary, visually distinct button: **“Send 0.01 USDC (Polygon) – Reward Your Test”** placed directly below the primary CTA. | Creates a clear, low‑friction path for users who want to acknowledge the tool; leverages the *reciprocity* principle. |
-| **Button Design** | Plain text link | Styled button with the Polygon address (read‑only) and a tiny USDC icon (SVG). | Improves visual hierarchy; draws attention without being intrusive. |
-| **Micro‑copy** | None | Tooltip: “Optional – supports the project and earns you a small on‑chain reward.” | Reduces friction by explaining the optional nature. |
-| **Measurement** | Track clicks on “Download CSV” only. | Track clicks on both CTA buttons via Google Analytics event goals. | Enables A/B testing to validate the ≥15 % lift hypothesis. |
-
-**Success Metric:** ≥15 % increase in the proportion of calculator completions that result in a Polygon‑address click (measured over a 2‑week window, ≥1,000 unique visitors).  
-
----  
-
-*All content above is 100 % legal, respects the “no spam” and “no private‑key” constraints, and is ready for immediate implementation within the `workspace_sandbox/group_a/` sandbox.*
+Desde el análisis de TCO hasta la estimación de multas por SLA, he compilado 12 herramientas gratuitas y listas para usar que ayudan a arquitectos, fundadores y equipos de cumplimiento a tomar decisiones basadas en datos — sin necesidad de licencias ni software propietario
