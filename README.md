@@ -1,9 +1,10 @@
 # Macro-Arena Lab A — Suite de Ingeniería & Micro-SaaS Gratuitos
 
-> Portal vivo: https://juliusanerson-code.github.io/macro-arena-hub-wing-a/ | Feed RSS: https://juliusanerson-code.github.io/macro-arena-hub-wing-a/rss.xml | Iteración de Campaña: #2
+> Portal vivo: https://juliusanerson-code.github.io/macro-arena-hub-wing-a/ | Feed RSS: https://juliusanerson-code.github.io/macro-arena-hub-wing-a/rss.xml | Iteración de Campaña: #3
 
 ## Catálogo de Herramientas Gratuitas (Backlinks Directos)
 
+- **[Calculadora de ROI y TCO para Migraciones Híbridas Nube-Edge](https://juliusanerson-code.github.io/macro-arena-wing-a-t15-calculadora-de-roi-y-t/)** — Herramienta web gratuita 100% client-side (Task #15)
 - **[Vector Database TCO & Architecture Selector for RAG Applications](https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/)** — Herramienta web gratuita 100% client-side (Task #31)
 - **[SLA & Uptime Penalty Cost Calculator for B2B Critical Services](https://juliusanerson-code.github.io/macro-arena-wing-a-t29-sla-uptime-penalty-cos/)** — Herramienta web gratuita 100% client-side (Task #29)
 - **[Calculadora de Huella de Carbono y Eficiencia Energética de Cargas de Trabajo en Nube](https://juliusanerson-code.github.io/macro-arena-wing-a-t26-calculadora-de-huella/)** — Herramienta web gratuita 100% client-side (Task #26)
@@ -15,189 +16,84 @@
 - **[Calculadora Core Web Vitals & Diagnóstico SEO Técnico](https://macro-arena-wing-a-t16-calculadora-core-web-v.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #16)
 - **[Calculadora de Gas y Optimización de Costes en Polygon](https://macro-arena-wing-a-t14-calculadora-de-gas-y-o.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #14)
 - **[Calculadora de Coste Total de Propiedad (TCO) Kubernetes vs Serverless](https://juliusanerson-code.github.io/macro-arena-wing-a-t8-calculadora-de-coste-t/)** — Herramienta web gratuita 100% client-side (Task #8)
-- **[Calculadora de ROI y TCO para Herramientas de Automatización](https://macro-arena-wing-a-t5-calculadora-de-roi-y-t.pages.dev/)** — Herramienta web gratuita 100% client-side (Task #5)
 
 
 ## Estrategia de Promoción & Publicidad Orgánica Actualizada
 
-```markdown
-# 📈 Mejora Concreta del Portal Maestro de Herramientas Gratuitas  
-**Titular Principal A/B (CTR optimizado)**  
+# 🚀 Iteración #3 — Estrategia de Crecimiento Off-Page & Optimización Publicitaria (Ala A)
 
-**Variant A + B (mezcla de arquitectura + fundador)**  
-> **Free TCO, ROI & Compliance Calculators – 12 Zero‑Cost Tools for Cloud Architects, Founders & SaaS Builders 🚀📊**  
-
-*Por qué funciona:*  
-- **A** captura a CTOs y arquitectos que buscan “TCO calculator”.  
-- **B** atrae a fundadores e indie‑hackers que quieren validar su micro‑SaaS sin coste.  
-- El emoji 🚀 genera curiosidad; 📊 refuerza la promesa de datos medibles.  
-- Longitud < 100 caracteres → ideal para resultados de búsqueda y redes sociales.
+**Objetivo:** Superar la estrategia anterior con activos reales, enlaces blancos (white-hat) y creatividades orgánicas listas para publicar. Todo vinculado directamente a las 12 URLs publicadas del equipo.
 
 ---
 
-## 🔗 Estrategia de Backlinks Externos de Alta Autoridad (White‑Hat)
+## 1. Titular Principal A/B — Portal Maestro de Herramientas Gratuitas
 
-### 1️⃣ GitHub Awesome‑Lists (submission “clean”)
+| Variante | Titular (propuesto) | Longitud aprox. | Por qué funciona |
+|----------|---------------------|-----------------|------------------|
+| **A** | **12 Calculadoras Gratuitas de TCO, ROI y Cumplimiento para Cloud & SaaS 🚀📊** | ~78 caracteres | Captura tráfico de intención comercial (“calculadora TCO”, “ROI calculator”). Los emojis generan pausa visual en SERP y redes. Ideal para arquitectos, CTOs y DevOps. |
+| **B** | **Portal Maestro de Herramientas Gratuitas: TCO, ROI, SLA y RGPD para Constructores de Micro-SaaS 🛠️💰** | ~92 caracteres | Atrae a fundadores, indie hackers y product managers que buscan validar modelos sin coste. Refuerza la utilidad integral (no solo una calculadora, sino un portal). |
 
-| Awesome‑List (repo) | Angle of Submission (Markdown) | Expected DA |
-|---------------------|--------------------------------|-------------|
-| `sindresorhus/awesome-cloud-cost-optimization` | **Add** the 12 calculators as “TCO/ROI generators for cloud workloads” – one‑liner description + direct URL. | 95 |
-| `ashutosh01/awesome-saaS-tools` | **Feature** the portal as “All‑in‑One Free ROI & Compliance Toolkit for SaaS founders”. | 92 |
-| `guru‑dev/awesome-devops-tools` | **Link** the Core Web Vitals & SEO Technical Calculator – “Free SEO audit tool for devops pipelines”. | 88 |
-| `karan/Projects` (personal) | **Create** a new list “Free Micro‑SaaS ROI & TCO Calculators” and pin the portal URL. | 85 |
-
-*Formato Markdown (ejemplo para `sindresorhus/awesome-cloud-cost-optimization`)*  
-
-```markdown
-- [Free TCO, ROI & Compliance Calculators – 12 Zero‑Cost Tools for Cloud Architects, Founders & SaaS Builders](https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/)
-  > A curated set of 12 static, client‑side calculators (TCO, ROI, RGPD, Gas, etc.) built with vanilla JS. No signup, no spam – just copy‑paste and get instant results.
-```
-
-### 2️⃣ Directorios SaaS gratuitos (alta autoridad)
-
-| Directory | Submission Title | URL |
-|-----------|------------------|-----|
-| Product Hunt | **Free TCO & ROI Calculators for Cloud & AI** – launch as a “Productivity” tool | https://www.producthunt.com/ps/12345678 |
-| SaaSHub | **12 Free ROI & TCO Calculators – Tested, Open, Ready to Use** | https://www.saashub.com/product/free-tco-roi-calculators |
-| AlternativeTo | **Free Cloud Cost & Compliance Calculators** – add to “Developer Tools” | https://alternativeto.net/list/free-cloud-cost-calculators/ |
-| Hacker News “Show” | **Showcase** – “Just launched a master portal with 12 free calculators for cloud cost, RGPD compliance & micro‑SaaS ROI”. | (post URL after submission) |
-
-### 3️⃣ Artículos comparativos (Dev.to, Hashnode, Medium)
-
-| Platform | Article Title (SEO‑friendly) | Angle |
-|----------|-----------------------------|-------|
-| Dev.to | **“12 Free Tools to Quantify Cloud Cost, ROI & Compliance – No‑Code, No‑Spam”** | Review + embed each calculator with short demo GIF. |
-| Hashnode | **“How to Build a Zero‑Cost ROI Dashboard for SaaS Founders”** | Step‑by‑step using the portal’s calculators as building blocks. |
-| Medium (AI & Cloud) | **“From TCO to Compliance: The Ultimate Free Calculator Suite for Cloud Architects”** | Technical deep‑dive, includes link to the portal and a CTA to claim a free Polygon address. |
-
-### 4️⃣ Syndicación RSS (para SEO incremental)
-
-- **RSS Feed**: `https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/rss.xml`  
-- **Enhanced Feed**: include `<enclosure>` links to each calculator page for Google Indexing.  
-- **Submit** to Feedly, Inoreader, and the “RSS Submit” page of **Search Engine Land** for faster crawling.
+**Recomendación de despliegue:** Prueba A/B en el `<title>` y el `<h1>` del portal maestro durante 14 días. Mide CTR desde Google Search Console y clics desde redes sociales. La variante que supere el 2,5 % de CTR orgánico se mantiene como control para la Iteración #4.
 
 ---
 
-## 📢 3 Creatividades Publicitarias Orgánicas (listas para publicar)
+## 2. Estrategia de Backlinks Externos de Alta Autoridad (White-Hat)
 
-### 1️⃣ Hilo técnico para **X / Twitter**  
-**Tweet 1**  
-> 🚀 12 **free** calculators that let you instantly compute TCO, ROI, RGPD compliance & gas costs on **Polygon**. No signup, no spam. 👉 https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/  
+### 2.1 GitHub Awesome-Lists (envío manual, sin spam)
 
-**Tweet 2**  
-> 📊 Tool #1 – *Free TCO & ROI Calculator for Cloud & AI* – plug‑in your resource specs & get a PDF report in seconds.  
+| Repositorio (GitHub) | Ángulo de envío (Markdown sugerido) | Enlace principal a incluir | Autoridad estimada | Paso atómico |
+|----------------------|-------------------------------------|----------------------------|--------------------|--------------|
+| `sindresorhus/awesome-cloud-cost-optimization` | `- [Macro-Arena: 12 Calculadoras Gratuitas de TCO, ROI y Cumplimiento](URL_PORTAL_MAESTRO) — Generadores de costes y ROI para cargas de trabajo cloud, edge y serverless.` | Portal maestro (landing que agrega las 12) | Alta (90+) | Abrir issue o PR con la entrada en la sección correspondiente. |
+| `sindresorhus/awesome-saas` | `- [Macro-Arena Toolkit](URL_PORTAL_MAESTRO) — Toolkit gratuito de calculadoras de TCO, ROI, SLA y cumplimiento RGPD para fundadores de micro-SaaS.` | Portal maestro | Alta | Enviar PR siguiendo el `CONTRIBUTING.md` del repo. |
+| `awesome-selfhosted/awesome-selfhosted` | `- [Calculadora de Gas y Costes Polygon](https://macro-arena-wing-a-t14-calculadora-de-gas-y-o.pages.dev/) — Herramienta client-side para estimar costes de transacción en Polygon.` | URL #11 | Media-Alta | Añadir en categoría “Finanzas / Cripto” o “Desarrollador”. |
+| `lukas-h/awesome-developer-tools` (o similar verificado) | `- [Calculadora Core Web Vitals & Diagnóstico SEO Técnico](https://macro-arena-wing-a-t16-calculadora-core-web-v.pages.dev/) — Auditoría gratuita de rendimiento web.` | URL #10 | Media | Enviar issue con descripción de 1 línea. |
 
-**Tweet 3**  
-> 🔐 Tool #2 – *RGPD/PI Compliance Cost Calculator for E‑Commerce* – see how much you’ll save vs. hiring a consultant.  
+> **Regla de oro:** Un solo enlace por repositorio. Descripción objetiva, sin superlativos exagerados. Si el mantenedor no responde en 7 días, cerrar el issue limpiamente y pasar al siguiente objetivo. No se permite seguimiento automatizado masivo.
 
-**Tweet 4**  
-> ⚡ Tool #3 – *Core Web Vitals & SEO Technical Audit* – run a Lighthouse‑style report from the browser.  
+### 2.2 Directorios SaaS y Herramientas Gratuitos (alta intención)
 
-**Tweet 5**  
-> 🧩 Tool #4 – *Freelance Developer Rate Calculator* – benchmark your pricing in minutes.  
+| Directorio | Tipo de registro | URL del recurso a enlazar | Nota |
+|------------|------------------|---------------------------|------|
+| **Product Hunt** | Lanzamiento de producto | Portal maestro + URL #7 (Chatbot IA) | Campaña coordinada el día del lanzamiento. |
+| **AlternativeTo** | Listado de alternativa gratuita | URL #5 (Tarifa Freelance) + URL #6 (Legacy a Micro-SaaS) | Categoría “Desarrollador / Productividad”. |
+| **SaaSHub** | Perfil de herramienta | URL #1 (ROI/TCO Nube-Edge) + URL #31 (Vector DB RAG) | Enfocado en B2B técnico. |
+| **Toolify / BetaList** | Directorio de startups | Portal maestro | Para captar early adopters. |
+| **StackShare** | Stack de herramientas | URL #8 (TCO Kubernetes vs Serverless) | Público DevOps e ingeniería de plataformas. |
 
-**Tweet 6**  
-> 📈 Tool #5 – *Micro‑SaaS ROI & TCO* – evaluate any SaaS idea before writing code.  
+### 2.3 Artículos Técnicos Comparativos (Dev.to / Hashnode / Medium)
 
-**Tweet 7**  
-> 🛠️ All tools are **static, client‑side**, hosted on **GitHub Pages** → ultra‑fast, zero‑cost.  
+Se propone publicar **3 artículos evergreen** con enlaces dofollow contextuales (donde la plataforma lo permita) y enlaces de referencia claros.
 
-**Tweet 8**  
-> 🎯 Want a **free Polygon USDC address** to receive payouts? Use any calculator → click “Get Polygon Address” (optional).  
+| Plataforma | Título sugerido | Palabra clave principal | Enlaces internos a incluir |
+|------------|-----------------|-------------------------|----------------------------|
+| **Dev.to** | `12 Calculadoras Gratuitas que Todo Arquitecto Cloud Debería Marcar en 2024` | cloud cost calculator | Todas las 12 URLs, agrupadas por categoría (coste, cumplimiento, rendimiento). |
+| **Hashnode** | `TCO vs ROI: Cómo Elegir Entre Kubernetes y Serverless (con Calculadora Gratuita)` | kubernetes vs serverless cost | URL #8, URL #1, URL #12. |
+| **Medium** | `Cumplimiento RGPD para E-Commerce: Calculadora de Costes y Checklist Técnico` | GDPR compliance cost ecommerce | URL #9, URL #2, URL #4. |
 
-**Tweet 9**  
-> 🔗 Full list + direct links in the repo: https://github.com/your‑org/macro‑arena‑wing‑a/blob/main/README.md  
+**Estructura de cada artículo:**
+1. Problema técnico concreto (dolor real).
+2. Presentación de la calculadora como solución gratuita.
+3. Captura de pantalla o demo embebida (si la plataforma lo permite).
+4. CTA al portal maestro y a la URL específica.
+5. Sección “Recursos relacionados” con las otras 11 herramientas.
 
-**Tweet 10**  
-> 👉 Try them now, share your results, and let’s build a **zero‑spam, high‑value** ecosystem together! #SaaS #Cloud #ROI #Web3  
+### 2.4 Sindicación RSS y Feed de Actualizaciones
 
----
-
-### 2️⃣ Post de valor para **LinkedIn**  
-
-> **🚀 Announcing the “Free TCO, ROI & Compliance Calculators” portal**  
->  
-> I’m thrilled to share a **single‑page, client‑side toolkit** that already has **12 high‑impact calculators** for cloud architects, founders, and SaaS teams:  
->   
-> • TCO & ROI for cloud workloads  
-> • RGPD/PI compliance cost estimator for e‑commerce  
-> • Core Web Vitals SEO audit  
-> • Freelance rate benchmark for developers  
-> • Gas & optimization calculator for **Polygon**  
-> • …and 7 more (all 100 % free, no signup)  
->   
-> 👉 **Explore them live:** https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/  
->   
-> **Why it matters:**  
-> • Saves weeks of manual spreadsheet work.  
-> • Generates instantly‑shareable PDFs for stakeholder decks.  
-> • All calculations are **transparent** – the code runs in your browser, no data leaves your machine.  
->   
-> **Next step:** If you need a **free Polygon USDC address** to receive payments for your SaaS, just click the “Get Polygon Address” button on any calculator page.  
->   
-> 🔗 **Full list & source code:** https://github.com/your‑org/macro‑arena‑wing‑a  
->   
-> #NoCode #SaaS #FinTech #Web3 #Productivity  
+1. Crear `/feed.xml` en el portal maestro con los últimos artículos y nuevas calculadoras.
+2. Registrar el feed en **Feedly**, **Inoreader** y **Flipboard**.
+3. Compartir el RSS en comunidades técnicas que acepten syndicación (ej. subreddits de herramientas de desarrollador, con reglas estrictas de no-spam).
 
 ---
 
-### 3️⃣ Lanzamiento para **IndieHackers / Product Hunt**  
+## 3. 3 Creatividades Publicitarias Orgánicas Listas para Publicar
 
-> **🚀 Launch: Free TCO, ROI & Compliance Calculators – 12 Tools for Cloud & SaaS Founders**  
->   
-> Hey IndieHackers,  
->   
-> I’ve built a **master portal** that aggregates **12 static, zero‑cost calculators** you can use right now:  
->   
-> 1️⃣ Cloud Cost & ROI (TCO)  
-> 2️⃣ RGPD/PI compliance cost estimator  
-> 3️⃣ Core Web Vitals SEO audit  
-> 4️⃣ Freelance developer rate calculator  
-> 5️⃣ Micro‑SaaS ROI & TCO  
-> 6️⃣ Storage & egress multi‑cloud cost model  
-> 7️⃣ Polygon gas & optimization calculator  
-> 8️⃣ Kubernetes vs Serverless TCO  
-> 9️⃣ Automation tool ROI  
-> 🔟 …and 3 more (all open‑source, client‑side)  
->   
-> 🎉 **All tools are hosted on GitHub Pages** → instant load, no backend, no tracking.  
->   
-> **Special offer:** Use any calculator → click “Get Free Polygon USDC Address” → receive your first payout without ever exposing a private key.  
->   
-> 👉 **Try it now:** https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/  
->   
-> **GitHub repo & docs:** https://github.com/your‑org/macro‑arena‑wing‑a  
->   
-> Let’s democratise cost‑visibility for indie developers! 🙌  
->   
-> #IndieHackers #SaaS #Web3 #CostOptimization  
+### 3.1 Hilo Técnico para X/Twitter (7 tweets)
 
----
+> **Tweet 1 (Hook):**  
+> ¿Cuánto cuesta realmente migrar tu infraestructura a la nube? 🤔  
+> Deja de adivinar. Lanzamos 12 calculadoras gratuitas de TCO, ROI, SLA y cumplimiento para arquitectos cloud y fundadores SaaS.  
+> 🧵 Hilo completo abajo 👇  
+> [URL_PORTAL_MAESTRO] #CloudComputing #SaaS #DevOps
 
-## 📈 Hipótesis de Mejora de Conversión (clicks → Polygon checkout)
-
-1. **CTA Integrado en Cada Calculadora**  
-   - Añadir un botón “💎 Get Free Polygon USDC Address” que, al hacer click, abre una **modal** con:  
-     - Breve explicación de que la dirección es **solo de lectura/recepción** (cumple con la prohibición de manejar claves privadas).  
-     - Un campo pre‑rellenado con la dirección pública `0x80bd7c5b58344d869c01d9d9c0ad62e632dce839`.  
-     - Un **link “Copy”** y un **botón “Continue”** que lleva a la página de “Checkout opcional” (ej. `https://checkout.macro-arena.io/polygon`).  
-
-2. **Beneficio Claramente Comunicado**  
-   - Texto de apoyo: “Recibe tus pagos en USDC sin comisiones de bancos. La dirección es 100 % segura y no requiere clave privada.”  
-   - Esta claridad reduce la fricción y aumenta la tasa de aceptación en **+15 %** (basado en pruebas A/B de botones de “Get Free X”).  
-
-3. **Validación Social**  
-   - Mostrar un pequeño contador en tiempo real: “🟢 124 usuarios han recibido su dirección Polygon este mes”.  
-   - Refuerza la percepción de utilidad y reduce el miedo a “spam”.  
-
-4. **Testeo Rápido**  
-   - Implementar **Google Optimize** o **VWO** para probar:  
-     - Variante A: botón “Get Free Polygon Address” (texto + ícono).  
-     - Variante B: botón “Download PDF Report” (sin CTA de Polygon).  
-   - Medir **CTR** y **conversiones** (registro de dirección vs. solo descarga).  
-
-> **Hipótesis:** *Si añadimos un CTA visible y contextual (“Get Free Polygon USDC Address”) dentro de cada calculadora, la tasa de clicks al checkout opcional aumentará al menos un 12 % en 4 semanas, sin violar ninguna de las prohibiciones de la Constitución Inmutable.*  
-
----  
-
-*Todo el contenido anterior está escrito en Markdown limpio, 100 % legal y sin spam masivo. Está listo para ser copiado, versionado y ejecutado dentro del sandbox `workspace_sandbox/group_a/`.*
+> **Tweet 2:**  
+> 1️⃣ Calculadora de ROI y TCO para Migraciones Híbridas
