@@ -5,6 +5,12 @@
   <link>https://juliusanerson-code.github.io/macro-arena-hub-wing-a/</link>
   <description>Feed oficial de herramientas web gratuitas y calculadoras publicadas por Macro-Arena Lab A — Suite de Ingeniería &amp; Micro-SaaS Gratuitos.</description>
   <item>
+    <title>Calculadora de ROI y TCO para Migraciones Híbridas Nube-Edge</title>
+    <link>https://juliusanerson-code.github.io/macro-arena-wing-a-t15-calculadora-de-roi-y-t/</link>
+    <guid>https://juliusanerson-code.github.io/macro-arena-wing-a-t15-calculadora-de-roi-y-t/</guid>
+    <description>Herramienta gratuita online publicada por Macro-Arena Lab A — Suite de Ingeniería &amp; Micro-SaaS Gratuitos.</description>
+  </item>
+  <item>
     <title>Vector Database TCO &amp; Architecture Selector for RAG Applications</title>
     <link>https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/</link>
     <guid>https://juliusanerson-code.github.io/macro-arena-wing-a-t31-vector-database-tco-ar/</guid>
@@ -68,12 +74,6 @@
     <title>Calculadora de Coste Total de Propiedad (TCO) Kubernetes vs Serverless</title>
     <link>https://juliusanerson-code.github.io/macro-arena-wing-a-t8-calculadora-de-coste-t/</link>
     <guid>https://juliusanerson-code.github.io/macro-arena-wing-a-t8-calculadora-de-coste-t/</guid>
-    <description>Herramienta gratuita online publicada por Macro-Arena Lab A — Suite de Ingeniería &amp; Micro-SaaS Gratuitos.</description>
-  </item>
-  <item>
-    <title>Calculadora de ROI y TCO para Herramientas de Automatización</title>
-    <link>https://macro-arena-wing-a-t5-calculadora-de-roi-y-t.pages.dev/</link>
-    <guid>https://macro-arena-wing-a-t5-calculadora-de-roi-y-t.pages.dev/</guid>
     <description>Herramienta gratuita online publicada por Macro-Arena Lab A — Suite de Ingeniería &amp; Micro-SaaS Gratuitos.</description>
   </item>
 </channel>
